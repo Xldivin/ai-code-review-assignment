@@ -125,8 +125,11 @@ If you were to test this function, what areas or scenarios would you focus on, a
 
 ## 4) Final Judgment
 - Decision: Request Changes 
+
 - Justification: All previously identified bugs, edge cases, and design flaws have been addressed. The function now includes robust input validation, improved email format checking.however, it still relies on basic, ASCII-only validation not international emails(non-ASCII) and does not fully verify email deliverability.
+
 - Confidence & unknowns: Confidence is high (90%) that the function behaves correctly under normal and edge-case inputs 
+
 - Unkown: - International Emails(non-ASCII, like "مستخدم@مثال.السعودية") are needed to be accepted, for now the functuion accept the ASCII emails only.
 
 ---
@@ -192,6 +195,9 @@ If you were to test this function, what areas or scenarios would you focus on, a
 
 ## 4) Final Judgment
 - Decision: Approve 
+
 - Justification: All previously identified bugs, edge cases, and design flaws in the original function have been addressed in the corrected version. The logic now correctly excludes None and non-numeric values from both the total and the count, preventing inaccurate averages. The function safely handles empty lists, lists with all invalid values, and mixed data types without raising errors. As a result, it produces correct, reliable, and predictable averages for any valid input.
+
 - Confidence & unknowns: Confidence is high (95%) that the function behaves correctly under normal and edge-case inputs 
+
 - Unknown:None.
